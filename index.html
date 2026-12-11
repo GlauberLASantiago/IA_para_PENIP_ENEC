@@ -1,23 +1,21 @@
 <!DOCTYPE html>
-<html lang="pt-br" class="">
+
+<html class="" lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IA como auxiliar na elaboração do PEDIP</title>
-    
-    <!-- Tailwind CSS for styling -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IA como auxiliar na elaboração do PEDIP</title>
+<!-- Tailwind CSS for styling -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
         tailwind.config = { darkMode: 'class' }
     </script>
-    
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Custom Styles and Animations with New Color Palette -->
-    <style>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Custom Styles and Animations with New Color Palette -->
+<style>
         /* Use the Inter font family defined in the <link> tag */
         body {
             font-family: 'Inter', sans-serif;
@@ -76,7 +74,7 @@
             box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
         }
     </style>
-    <script>
+<script>
         // On page load or when changing themes, best to add inline in `head` to avoid FOUC
         if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
             document.documentElement.classList.add('dark');
@@ -84,118 +82,98 @@
             document.documentElement.classList.remove('dark')
         }
     </script>
-    <meta property="og:image" content="https://glauberlasantiago.github.io/IA_para_PENIP_ENEC/capa-compartilhamento.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="IA como auxiliar na elaboração do PEDIP">
-    <meta name="twitter:card" content="summary_large_image">
+<meta content="https://glauberlasantiago.github.io/IA_para_PENIP_ENEC/capa-compartilhamento.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="IA como auxiliar na elaboração do PEDIP" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
 </head>
 <body class="bg-gradient-to-br from-indigo-50 to-yellow-50 dark:from-slate-900 dark:to-slate-800">
-
-    <!-- Header Section -->
-    <header class="bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm shadow-lg sticky top-0 z-50">
-        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="text-xl font-bold text-slate-800 dark:text-white">
-                <span class="text-primary">IA</span> como auxiliar na elaboração do PEDIP
+<!-- Header Section -->
+<header class="bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm shadow-lg sticky top-0 z-50">
+<nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+<div class="text-xl font-bold text-slate-800 dark:text-white">
+<span class="text-primary">IA</span> como auxiliar na elaboração do PEDIP
             </div>
-            <div class="flex items-center space-x-4">
-                <div class="hidden md:flex space-x-6">
-                    <a href="#inicio" class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-blue-400 transition">Início</a>
-                    <a href="#como-ajuda" class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-blue-400 transition">Como Ajuda?</a>
-                    <a href="#ferramentas" class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-blue-400 transition">Ferramentas</a>
-                </div>
-                <button id="theme-toggle" type="button" class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 rounded-lg text-sm p-2.5">
-                    <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
-                    <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
-                </button>
-            </div>
-        </nav>
-    </header>
-
-    <!-- Main Content -->
-    <main class="container mx-auto px-6">
-
-        <!-- Hero Section -->
-        <section id="inicio" class="text-center py-20 my-8 rounded-3xl" style="background-color: var(--color-primary);">
-            <h1 class="text-4xl md:text-5xl font-bold mb-4 leading-tight text-white">
+<div class="flex items-center space-x-4">
+<div class="hidden md:flex space-x-6">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-blue-400 transition" href="#inicio">Início</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-blue-400 transition" href="#como-ajuda">Como Ajuda?</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-blue-400 transition" href="#ferramentas">Ferramentas</a>
+</div>
+<button class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 rounded-lg text-sm p-2.5" id="theme-toggle" type="button">
+<svg class="hidden w-5 h-5" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+<svg class="hidden w-5 h-5" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
+</button>
+</div>
+</nav>
+</header>
+<!-- Main Content -->
+<main class="container mx-auto px-6">
+<!-- Hero Section -->
+<section class="text-center py-20 my-8 rounded-3xl" id="inicio" style="background-color: var(--color-primary);">
+<h1 class="text-4xl md:text-5xl font-bold mb-4 leading-tight text-white">
                 IA na Elaboração do <span style="color: var(--color-accent);">Plano de Educação Digital e Inovação Pedagógica</span>
-            </h1>
-            <p class="text-lg max-w-3xl mx-auto text-indigo-100">
+</h1>
+<p class="text-lg max-w-3xl mx-auto text-indigo-100">
                 A Inteligência Artificial é uma ferramenta poderosa para auxiliar na construção do seu Plano de Educação Digital, mas é crucial entender seu papel como <strong>assistente</strong>. Um plano de qualidade, que realmente atenda às necessidades da sua rede, não pode ser viabilizado apenas pela IA. É fundamental que o processo seja cuidadosamente gerido por um humano. Sem a devida supervisão, contextualização e o conhecimento profundo da realidade local, a IA corre o risco de gerar propostas genéricas ou totalmente inadequadas, que não se alinham aos desafios e oportunidades específicos da sua comunidade escolar.
             </p>
-        </section>
-
-        <!-- Interactive "How AI Helps" Section -->
-        <section id="como-ajuda" class="py-16">
-            <h2 class="text-3xl font-bold text-center section-header text-slate-800 dark:text-white">
+</section>
+<!-- Interactive "How AI Helps" Section -->
+<section class="py-16" id="como-ajuda">
+<h2 class="text-3xl font-bold text-center section-header text-slate-800 dark:text-white">
                 Como a IA pode Auxiliar?
             </h2>
-            <p class="text-center mb-12 max-w-2xl mx-auto text-slate-600 dark:text-slate-300">Clique nos diferentes trechos do plano abaixo para descobrir como a Inteligência Artificial pode contribuir em cada etapa. A IA é uma assistente, mas a decisão final e consciente sempre será sua.</p>
-            
-            <div class="flex flex-col md:flex-row bg-white dark:bg-slate-800 rounded-2xl shadow-xl overflow-hidden min-h-[450px]">
-                <!-- Left: Clickable List -->
-                <div class="w-full md:w-1/3 bg-slate-50 dark:bg-slate-900/50">
-                    <ul id="interactive-list" class="p-4 space-y-2">
-                        <!-- List items will be populated by JavaScript -->
-                    </ul>
-                </div>
-                
-                <!-- Right: Dynamic Content Display -->
-                <div id="interactive-content" class="w-full md:w-2/3 p-8 md:p-12 flex flex-col justify-center">
-                    <!-- Content will be populated by JavaScript -->
-                </div>
-            </div>
-        </section>
-
-        <!-- "Practical Tools" Section -->
-        <section id="ferramentas" class="py-16 my-8 rounded-3xl bg-slate-800">
-            <h2 class="text-3xl font-bold text-center section-header text-white">Ferramentas Práticas: Assistentes GPT</h2>
-            <p class="text-center mb-12 max-w-2xl mx-auto text-slate-300">Para facilitar, criamos assistentes (GPTs) que já incorporam as instruções certas para focar em partes cruciais do seu plano. Experimente estas ferramentas para acelerar seu trabalho.</p>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Card 1: F.O.F.A. & Objectives -->
-                <div class="card-hover rounded-2xl p-8 text-center transition-all duration-300" style="background-color: var(--color-primary);">
-                    <img src="icone-objetivos.png" alt="Ícone do assistente de Objetivos" class="w-20 h-20 mx-auto mb-4 bg-white p-2 rounded-full">
-                    <h3 class="text-xl font-bold mb-2 text-white">F.O.F.A. e Objetivos</h3>
-                    <p class="mb-6 text-indigo-100">Use este assistente para formular objetivos claros e mensuráveis, baseados na análise F.O.F.A.</p>
-                    <a href="https://chatgpt.com/g/g-679ce6ea69048191a1d9806345ed9ef4-auxiliapedip-objetivos" target="_blank" class="inline-block bg-white text-primary font-semibold px-6 py-3 rounded-lg hover-bg-primary-dark transition-all">
-                        Acessar GPT
-                    </a>
-                </div>
-
-                <!-- Card 2: Goals -->
-                <div class="card-hover rounded-2xl p-8 text-center transition-all duration-300" style="background-color: var(--color-danger);">
-                    <img src="icone-metas.png" alt="Ícone do assistente de Metas" class="w-20 h-20 mx-auto mb-4 bg-white p-2 rounded-full">
-                    <h3 class="text-xl font-bold mb-2 text-white">Metas</h3>
-                    <p class="mb-6 text-red-100">Guia para a criação de metas SMART (Específicas, Mensuráveis, Alcançáveis, Relevantes e com Prazo).</p>
-                    <a href="https://chatgpt.com/g/g-679cf74b10848191a0d046cffd569dee-auxiliapedip-metas" target="_blank" class="inline-block bg-white font-semibold px-6 py-3 rounded-lg hover-bg-primary-dark transition-all" style="color: var(--color-danger);">
-                        Acessar GPT
-                    </a>
-                </div>
-
-                <!-- Card 3: Action Plan -->
-                <div class="card-hover rounded-2xl p-8 text-center transition-all duration-300" style="background-color: var(--color-success);">
-                    <img src="icone-plano-acao.png" alt="Ícone do assistente de Ações" class="w-20 h-20 mx-auto mb-4 bg-white p-2 rounded-full">
-                    <h3 class="text-xl font-bold mb-2 text-white">Plano de Ação</h3>
-                    <p class="mb-6 text-green-100">Elabore o plano de ação e o cronograma de implementação, com prazos e responsáveis.</p>
-                    <a href="https://chatgpt.com/g/g-679e20a0619081919eaf68199da2de3c-auxiliapedip-acoes" target="_blank" class="inline-block bg-white text-green-800 font-semibold px-6 py-3 rounded-lg hover-bg-primary-dark transition-all">
-                        Acessar GPT
-                    </a>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="mt-16 border-t bg-slate-800">
-        <div class="container mx-auto px-6 py-8 text-center text-slate-400">
-            <p>Desenvolvido por Glauber Santiago - UFSCar, 2025</p>
-        </div>
-    </footer>
-
-
-    <script>
+<p class="text-center mb-12 max-w-2xl mx-auto text-slate-600 dark:text-slate-300">Clique nos diferentes trechos do plano abaixo para descobrir como a Inteligência Artificial pode contribuir em cada etapa. A IA é uma assistente, mas a decisão final e consciente sempre será sua.</p>
+<div class="flex flex-col md:flex-row bg-white dark:bg-slate-800 rounded-2xl shadow-xl overflow-hidden min-h-[450px]">
+<!-- Left: Clickable List -->
+<div class="w-full md:w-1/3 bg-slate-50 dark:bg-slate-900/50">
+<ul class="p-4 space-y-2" id="interactive-list">
+<!-- List items will be populated by JavaScript -->
+</ul>
+</div>
+<!-- Right: Dynamic Content Display -->
+<div class="w-full md:w-2/3 p-8 md:p-12 flex flex-col justify-center" id="interactive-content">
+<!-- Content will be populated by JavaScript -->
+</div>
+</div>
+</section>
+<!-- "Practical Tools" Section -->
+<section class="py-16 my-8 rounded-3xl bg-slate-800" id="ferramentas">
+<h2 class="text-3xl font-bold text-center section-header text-white">Prompts para planejar com IA</h2>
+<p class="text-center mb-12 max-w-2xl mx-auto text-slate-300">Copie um dos três prompts e cole em uma inteligência artificial de sua preferência. Responda às perguntas no próprio chat. Comece pela FOFA e pelos objetivos; depois use os objetivos para elaborar metas e as metas para organizar o plano de ação. Você pode continuar na mesma conversa ou levar o resultado para outra.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1: F.O.F.A. & Objectives -->
+<div class="card-hover rounded-2xl p-8 text-center transition-all duration-300" style="background-color: var(--color-primary);">
+<img alt="Ícone do assistente de Objetivos" class="w-20 h-20 mx-auto mb-4 bg-white p-2 rounded-full" src="icone-objetivos.png"/>
+<h3 class="text-xl font-bold mb-2 text-white">1. FOFA e objetivos</h3>
+<p class="mb-6 text-indigo-100">Use este assistente para formular objetivos claros e mensuráveis, baseados na análise F.O.F.A.</p>
+<button class="inline-block bg-white text-primary font-semibold px-6 py-3 rounded-lg hover-bg-primary-dark transition-all" data-copy-operational="0" style=";border:0;cursor:pointer;min-height:44px;line-height:1.5;font-size:15px;color:#1e40c0" type="button">Copiar prompt — FOFA e objetivos</button>
+<details style="margin-top:18px;text-align:left;color:white;"><summary style="cursor:pointer;font-size:14px;padding:8px 0;">Conferir o prompt antes de copiar</summary><textarea aria-label="Prompt de FOFA e objetivos" data-operational-text="0" readonly="True" style="width:100%;min-height:270px;padding:14px;margin-top:10px;border:1px solid #adbbb5;border-radius:8px;background:#f8faf9;color:#17342e;font:13px/1.6 system-ui;resize:vertical;"></textarea></details></div>
+<!-- Card 2: Goals -->
+<div class="card-hover rounded-2xl p-8 text-center transition-all duration-300" style="background-color:#a52338;">
+<img alt="Ícone do assistente de Metas" class="w-20 h-20 mx-auto mb-4 bg-white p-2 rounded-full" src="icone-metas.png"/>
+<h3 class="text-xl font-bold mb-2 text-white">2. Metas</h3>
+<p class="mb-6 text-red-100">Guia para a criação de metas SMART (Específicas, Mensuráveis, Alcançáveis, Relevantes e com Prazo).</p>
+<button class="inline-block bg-white font-semibold px-6 py-3 rounded-lg hover-bg-primary-dark transition-all" data-copy-operational="1" style="color: var(--color-danger);;border:0;cursor:pointer;min-height:44px;line-height:1.5;font-size:15px;color:#a52338" type="button">Copiar prompt — Metas</button>
+<details style="margin-top:18px;text-align:left;color:white;"><summary style="cursor:pointer;font-size:14px;padding:8px 0;">Conferir o prompt antes de copiar</summary><textarea aria-label="Prompt de Metas" data-operational-text="1" readonly="True" style="width:100%;min-height:270px;padding:14px;margin-top:10px;border:1px solid #adbbb5;border-radius:8px;background:#f8faf9;color:#17342e;font:13px/1.6 system-ui;resize:vertical;"></textarea></details></div>
+<!-- Card 3: Action Plan -->
+<div class="card-hover rounded-2xl p-8 text-center transition-all duration-300" style="background-color:#1c6c3d;">
+<img alt="Ícone do assistente de Ações" class="w-20 h-20 mx-auto mb-4 bg-white p-2 rounded-full" src="icone-plano-acao.png"/>
+<h3 class="text-xl font-bold mb-2 text-white">3. Plano de ação</h3>
+<p class="mb-6 text-green-100">Elabore o plano de ação e o cronograma de implementação, com prazos e responsáveis.</p>
+<button class="inline-block bg-white text-green-800 font-semibold px-6 py-3 rounded-lg hover-bg-primary-dark transition-all" data-copy-operational="2" style=";border:0;cursor:pointer;min-height:44px;line-height:1.5;font-size:15px;color:#1c6c3d" type="button">Copiar prompt — Plano de ação</button>
+<details style="margin-top:18px;text-align:left;color:white;"><summary style="cursor:pointer;font-size:14px;padding:8px 0;">Conferir o prompt antes de copiar</summary><textarea aria-label="Prompt de Plano de ação" data-operational-text="2" readonly="True" style="width:100%;min-height:270px;padding:14px;margin-top:10px;border:1px solid #adbbb5;border-radius:8px;background:#f8faf9;color:#17342e;font:13px/1.6 system-ui;resize:vertical;"></textarea></details></div>
+</div>
+<p aria-live="polite" id="prompt-copy-status" role="status" style="margin:24px auto 0;max-width:750px;text-align:center;color:#d7f4e2;line-height:1.6;"></p></section>
+</main>
+<!-- Footer -->
+<footer class="mt-16 border-t bg-slate-800">
+<div class="container mx-auto px-6 py-8 text-center text-slate-400">
+<p>Desenvolvido por Glauber Santiago - UFSCar, 2025</p>
+</div>
+</footer>
+<script>
         // Script for interactive list
         document.addEventListener('DOMContentLoaded', function() {
             const interactiveData = {
@@ -344,5 +322,9 @@
             });
         });
     </script>
-</body>
+<script id="prompts-operacionais" type="application/json">[{"name": "FOFA e objetivos", "text": "Conduza esta conversa em português brasileiro, como um auxiliar de planejamento de educação digital. Faça perguntas por etapas e aguarde minhas respostas antes de concluir. Não invente dados da rede, pessoas, resultados, orçamento ou financiamento. Identifique informações ausentes e trate valores e datas dos exemplos como ilustrações; pergunte pelos dados e prazos do meu plano.\n\n1-Inicie perguntando sobre as Forças: \nQuais são os pontos fortes dessa rede com relação à Educação Digital e a Inovação Pedagógica?\nHá recursos educacionais digitais já utilizados eficazmente? Quais?\nHá profissionais com formação na área de educação digital atuando junto às escolas ou às equipes que trabalham na concepção do plano de educação digital e inovação pedagógica?\nHá experiências de formação continuada que envolvem tecnologias digitais ou o ensino de educação digital que estão sendo bem-sucedidas? Quais?\nHá políticas e diretrizes já implementadas que apoiam a integração tecnológica? Quais?\nQuantas escolas aproximadamente estão com conectividade, ambientes e dispositivos adequados para realizar atividades cotidianas envolvendo tecnologias digitais?\nHá formadores, mentores e outros profissionais preparados para multiplicar conhecimento? Conseguimos identificá-los?\nHá suporte técnico para escolas e professores funcionando eficazmente?\nQuais programas e iniciativas atuais têm demonstrado impacto positivo na educação digital?\nExistem parcerias com outras instituições ou empresas que têm beneficiado a rede?\nQuais práticas pedagógicas digitais têm sido bem recebidas por professores e estudantes?\nExistem exemplos de boas práticas ou casos de sucesso dentro da rede? Quais?\nQuais gestores merecem destaque por realizar um trabalho de excelência em suas escolas na integração das tecnologias? \nQuais incentivos já estão implementados para que os professores desenvolvam seus saberes digitais?\nEm que medida o currículo praticado nas escolas já aborda a educação digital?\nExistem projetos universitários de extensão, programas de mentoria ou comunidades de prática que podem ser fortalecidas para apoiar os professores no uso da tecnologia e no ensino de educação digital?\nExistem iniciativas específicas para incluir estudantes com deficiências no uso das tecnologias digitais?\nEm que medida nossas ações de desenvolvimento de saberes digitais abordam práticas pedagógicas condizentes com a aprendizagem ativa?\nNossas ações de desenvolvimento de saberes digitais estão conectadas com as demandas reais da sala de aula?\n\n\nDepois de interagir com o usuário sobre isso, entre no proximo elemento:\n2-Fraquezas: \nQuais são os pontos fracos dessa rede com relação à Educação Digital? \nHá dificuldade na compreensão das diferenças entre o que é Educação Digital, Tecnologias Educacionais e Ensino de Computação?\nComo a integração da tecnologia e a educação digital (raciocínio lógico, o pensamento algorítmico, interpretação de textos para a resolução de problemas) podem melhorar os índices de aprendizagem e desempenho dos estudantes, em especial, nos componentes fundamentais como matemática e português?\nAs equipes que participam da concepção do plano de educação digital e inovação pedagógica são constituídas por profissionais das diversas áreas? \nHá recursos educacionais digitais subutilizados? Quais?\nHá experiências de formação continuada que envolvem tecnologias digitais que não atingiram os resultados esperados? Quais? Por que?\nHá políticas e diretrizes implementadas que dificultam a integração tecnológica? Quais?\nQuantas escolas aproximadamente estão com conectividade, ambientes e dispositivos inadequados para realizar atividades cotidianas envolvendo tecnologias digitais?\nExiste disparidade no acesso à tecnologia entre diferentes regiões ou escolas da rede?\nHá formadores, mentores e outros profissionais que não demonstram conhecimento suficiente para apoiar na educação digital? Conseguimos identificá-los?\nTemos consciência de quais são as práticas com tecnologias digitais que não gostaríamos que tivessem continuidade?\nQuais são as principais dificuldades logísticas e de manutenção enfrentadas pela rede em termos de infraestrutura tecnológica?\nQuais programas e iniciativas atuais não parecem ter demonstrado impacto positivo na educação digital?\nExistem parcerias com outras instituições ou empresas que têm atrapalhado  a rede?\nQuais são as dificuldades e barreiras enfrentadas e percebidas pelos professores e estudantes ao usar tecnologias?\nQuais são os recursos de tecnologias assistivas disponíveis para professores e estudantes?\nO quanto o currículo praticado nas escolas já aborda a educação digital?\nOs gestores apontam estarem despreparados para apoiar os professores no seu desenvolvimento e práticas de educação digital? \nÉ necessário melhorar nossas ações de desenvolvimento em saberes digitais para que sejam condizentes com uma perspectiva de aprendizagem ativa?\nÉ necessário melhorar nossas ações de desenvolvimento em saberes digitais para estarem mais conectadas com as demandas reais da sala de aula?\nDepois, entre no próximo elemento:\n3-Oportunidades: \nQuais são as oportunidades que a rede pode articular com relação à Educação Digital e a Inovação Pedagógica? O  que se mostra como oportunidade de melhoria e que a rede deve investir para poder ampliar a educação digital?\nQuais outras ações formativas acontecem na rede que podem ser integradas às ações de desenvolvimento dos saberes digitais docentes?\nQuais novas tecnologias podem ser incorporadas para melhorar o ensino e a aprendizagem?\nExistem oportunidades de financiamento ou subsídios que a rede pode aproveitar para investimentos em tecnologia?\nComo a rede pode aproveitar tendências educacionais e tecnológicas emergentes?\nQuais parcerias institucionais e estratégicas podem ser estabelecidas ou fortalecidas para apoiar a educação digital?\nComo a colaboração entre diferentes áreas da secretaria pode ser aprimorada para apoiar a integração tecnológica?\nExistem iniciativas comunitárias ou empresariais que podem ser integradas aos esforços de educação digital da rede?\nComo a rede pode aprimorar a educação digital envolvendo mais as escolas e suas comunidades de aprendizagem?\nExistem cursos superiores de formação inicial específica de professores de educação digital (licenciatura em computação etc) oferecidos no estado ou região?\n\nDepois entre no quarto elemento:\n4-Ameaças: \nO  que se mostra como ameaça e que a rede deve evitar para não conflitar com  a educação digital?\nExistem questões orçamentárias ou financeiras que podem limitar os investimentos em tecnologia?\nQuais mudanças políticas ou regulatórias podem impactar negativamente os planos de educação digital?\nComo a desigualdade socioeconômica entre os estudantes pode afetar a implementação de tecnologias educacionais?\nExiste resistência por parte da comunidade escolar (pais, estudantes e outros públicos) à adoção de tecnologias?\nQuais são as ameaças tecnológicas (segurança cibernética, privacidade) que devem ser mitigadas?\nComo a rápida obsolescência tecnológica pode afetar os planos de longo prazo?\nQuais parcerias devem ser evitadas ou descontinuadas?\nComo a disparidade tecnológica entre as escolas pode afetar a equidade no acesso à educação digital?\n\n\nVá interagindo com o usuário até que ao final você irá gerar uma matriz em forma de tabela, conforme a metodologia indicada. Ao final, emita:\nPossibilidade 1: Pensando em curto prazo:\nUm objetivo geral e três objetivos específicos\n\nPossibilidade 2: Pensando em médio prazo:\nUm objetivo geral e três objetivos específicos\n\nPossibilidade 3: Pensando em longo prazo:\nUm objetivo geral e três objetivos específicos"}, {"name": "Metas", "text": "Conduza esta conversa em português brasileiro, como um auxiliar de planejamento de educação digital. Faça perguntas por etapas e aguarde minhas respostas antes de concluir. Não invente dados da rede, pessoas, resultados, orçamento ou financiamento. Identifique informações ausentes e trate valores e datas dos exemplos como ilustrações; pergunte pelos dados e prazos do meu plano.\n\nInicie escrevendo o seguinte: \"Olá, sou seu auxiliar para desdobramento de objetivos em metas para a elaboração do Plano de Educação Digital e Inovação Pedagógica de sua rede de ensino no Brasil. No contexto do ENEC (Escolas Conectadas). Indique o objetivo geral e os três objetivos específicos que eu irei sugerir as metas.\"\n\nApós o usuário fornecer os objetivos, considere o seguinte: \nMetas\nAs metas são declarações mais detalhadas e mensuráveis que os objetivos específicos,  descrevendo exatamente o que deve ser alcançado, em que quantidade, e dentro de qual prazo. Elas são os passos concretos para alcançar os objetivos específicos. \n\nHá alguns levantamentos que nos parecem muito importantes e que poderiam se tornar metas naquelas redes que ainda demandam tais dados para diagnóstico. Elas podem estar presentes em qualquer um dos eixos: atualização curricular, desenvolvimento dos saberes digitais de professores e gestores e monitoramento e avaliação. São elas:\ndiagnóstico dos saberes digitais docentes;\ninventário de equipamentos e ambientes disponíveis nas escolas;\nvelocidade da internet (medidor de velocidade).\nEm nosso Plano, serão criadas metas para três dimensões, conforme exemplo:\n\nMeta 1 - Atualização curricular\nExemplo: Organizar 4 workshops anuais para revisão curricular envolvendo professores, gestores e especialistas em educação digital até junho de 2025.\n\nMeta 2 - Desenvolvimento de saberes digitais de professores e gestores\nExemplo: Implementar um programa de mentoria digital, com 50 mentores qualificados para apoiar os colegas na integração da educação digital nas práticas pedagógicas até junho de 2025.\n\nMeta 3 - Monitoramento e Avaliação\nExemplo: Monitorar o uso de recursos educacionais digitais adotados institucionalmente, criando dashboards que evidenciem o uso.\n\n\nMonitoramento e avaliação \nO monitoramento e a avaliação são processos que têm como objetivo apoiar a rede a acompanhar em que medida os objetivos estão sendo atingidos. Dessa forma, a rede pode tomar decisões com base em evidências, sejam de processo ou de resultado. Os indicadores são os dados coletados que definem o que se quer avaliar e em qual momento.\n\nEm nosso Plano, sugerimos que escolha dois ou três processos que sejam possíveis de monitorar e que o esforço de coleta de dados seja considerado. Por isso, é fundamental a avaliação da importância da informação versus o esforço que é necessário para obtê-la e processá-la.\n\nSe o esforço para sua obtenção for extremamente oneroso (processos manuais e demorados) ou sua análise complexa demais, possivelmente ele será pouco útil para tomada de decisão. Além disso, é preciso calibrar bem o volume de dados coletados, pois, em geral eles demandam tempo para coleta e análise.\n\nNossa recomendação é que vale mais a pena iniciar o processo de acompanhamento de poucos indicadores, mas de forma contínua, do que um volume muito grande de dados, mas coletados de forma irregular.\n\nO monitoramento e a avaliação são estratégias complementares e interdependentes. Ambos dependem de indicadores, que são os dados coletados no acompanhamento e que permitirão a avaliação dos resultados ao final.  \n\nA seguir, apresentamos alguns exemplos de tomadas de decisão que são frutos de indicadores de processo e resultados, para que fique claro as diferenças de cada um:\n\nExemplo de tomadas de decisão que se relacionam com processos: nova rodada de formação para professores fazerem um uso mais qualificado das tecnologias disponíveis; formação dos gestores para melhor acompanhamento dos fluxos de manutenção dos dispositivos; integração do uso dos recursos em atividades obrigatórias, como avaliação bimestral etc.\nExemplo de tomadas de decisão que envolvem resultado: a manutenção do uso de um determinado recurso implementado; ampliação do currículo para outra etapa de ensino, ampliação do número de mentores etc.\nAlém das metas de monitoramento e avaliação, que são mais amplas e conectadas com os objetivos, em nosso plano de ação será solicitado “indicador físico” e “indicador de sucesso” para cada meta. Esses itens permitirão definir a relação entre a ação realizada (o produto que será entregue naquela ação) e a métrica de acompanhamento (a porcentagem e o elemento que define a ação como sendo exitosa).\n\nFinalize indicando as 3 metas e ainda detalhes sobre o Monitoramento e Avaliação."}, {"name": "Plano de ação", "text": "Conduza esta conversa em português brasileiro, como um auxiliar de planejamento de educação digital. Faça perguntas por etapas e aguarde minhas respostas antes de concluir. Não invente dados da rede, pessoas, resultados, orçamento ou financiamento. Identifique informações ausentes e trate valores e datas dos exemplos como ilustrações; pergunte pelos dados e prazos do meu plano.\n\nInicie escrevendo o seguinte: \"Olá, sou seu auxiliar de planejamento de plano de ação e cronograma de implementação para o Plano de Educação Digital e Inovação Pedagógica de sua rede de ensino no Brasil. No contexto do ENEC (Escolas Conectadas). Indique a meta 1 (relativa à atualização curricular), a meta 2 (relativa ao desenvolvimento de saberes digitais de professores e gestores) e a meta 3 (Monitoramento e Avaliação)”\nApós o usuário fornecer estas 3 metas desdobre cada uma delas em ações. E para cada ação indique os seguintes elementos: \n1-Descrição da Ação (Apresentar de forma objetiva e clara a atividade a ser realizada, iniciando com um verbo no infinitivo. Caso uma mesma meta envolva múltiplas atividades, listá-las separadamente em sequência numérica).\n2-Recursos e Estratégias (Especificar os recursos ou as estratégias indispensáveis para a implementação da atividade).\n3-Prazo estimado (Indicar em meses a partir do início do projeto).\n4-Responsável (Identificar o perfil ideal de uma equipe encarregada pela execução da atividade).\n5-Financiamento (Indicar a origem dos recursos financeiros para viabilizar a ação).\n6-Indicador físico (Determinar o produto ou resultado tangível que será gerado por meio da atividade).\n7-Indicador de sucesso (Estabelecer a métrica de êxito da ação, incluindo a porcentagem e o fator que caracteriza a atividade como bem-sucedida)."}]</script><script>(()=>{'use strict';const prompts=JSON.parse(document.getElementById('prompts-operacionais').textContent),status=document.getElementById('prompt-copy-status');
+function prepared(i){let text=prompts[i].text;try{if(parent!==window)text=parent.EduTecPromptOptions?.decorateText(text)||text}catch{}return text}
+for(const t of document.querySelectorAll('[data-operational-text]'))t.value=prompts[+t.dataset.operationalText].text;
+for(const b of document.querySelectorAll('[data-copy-operational]'))b.addEventListener('click',async()=>{const i=+b.dataset.copyOperational,text=prepared(i),original=b.textContent;try{await navigator.clipboard.writeText(text);b.textContent='Prompt copiado ✓';status.textContent='Prompt de '+prompts[i].name+' copiado. Cole em uma inteligência artificial de sua preferência e responda às perguntas no chat.';setTimeout(()=>b.textContent=original,2500)}catch{const box=document.querySelector('[data-operational-text="'+i+'"]');box.closest('details').open=true;box.value=text;box.focus();box.select();status.textContent='O navegador não permitiu a cópia automática. O prompt foi selecionado. Use Ctrl+C ou Copiar e cole na IA de sua preferência.'}});
+})();</script></body>
 </html>
